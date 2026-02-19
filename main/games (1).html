@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<title>Games</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+/* Navbar Mega Menu */
+.navbar-nav {
+    align-items: center;
+}
+
+.custom-dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dropbtn:hover {
+    color: #ff0000;
+    text-shadow: 0 0 8px red;
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 900px;
+    background: #111;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.5);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+    z-index: 999;
+}
+
+.custom-dropdown:hover > .dropdown-content,
+.custom-dropdown.open > .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Genres layout */
+.genres {
+    display: flex;
+    gap: 25px;
+}
+
+.genre-box {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.genre-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px red;
+}
+
+.genre-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: red;
+    text-transform: uppercase;
+}
+
+.game {
+    font-size: 18px;
+    margin: 10px 0;
+    color: red;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.game:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 12px red;
+}
+
+/* Mobile support */
+@media(max-width: 991px){
+    .dropdown-content {
+        position: static;
+        transform: translateY(0);
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+}
+/* ===== PAGE CONTENT ===== */
+.featured-games {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    background: #1a1a1a;
+    width: 280px;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(255,0,0,0.5);
+}
+
+.card h3 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+</style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <img src="https://image2url.com/r2/default/images/1771263007591-328035b0-895a-4e0e-9355-4720e5d9ab95.png" alt="logo">
+    <a class="navbar-brand" href="landingpage.html">GameX</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+
+        <li class="nav-item custom-dropdown">
+  <a class="nav-link dropbtn">🎮 GAMES</a>
+
+<div class="dropdown-content">
+    <div class="genres">
+
+      <div class="genre-box">
+        <div class="genre-title">Survival</div>
+        <a href="https://www.minecraft.net/en-us"><div class="game">Minecraft</div></a>
+        <a href="https://store.steampowered.com/app/252490/Rust/"><div class="game">Rust</div></a>
+        <a href="https://playark.com/"><div class="game">ARK</div></a>
+        <a href="https://store.steampowered.com/app/264710/Subnautica/"><div class="game">Subnautica</div></a>
+        <a href="https://endnightgames.com/games/the-forest"><div class="game">The Forest</div></a>
+        <a href="https://dayz.com/"><div class="game">DayZ</div></a>
+      </div>
+
+      <div class="genre-box">
+        <div class="genre-title">Shooting</div>
+        <a href="https://www.counter-strike.net/"><div class="game">CS2</div></a>
+        <a href="https://www.callofduty.com/"><div class="game">Call of Duty</div></a>
+        <a href="https://playvalorant.com/en-gb/"><div class="game">Valorant</div></a>
+        <a href="https://www.ea.com/en/games/apex-legends/apex-legends"><div class="game">Apex Legends</div></a>
+        <a href="https://overwatch.blizzard.com/en-us/"><div class="game">Overwatch 2</div></a>
+        <a href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege"><div class="game">Rainbow Six Siege</div></a>
+      </div>
+
+      <div class="genre-box">
+        <div class="genre-title">Sandbox</div>
+        <a href="https://www.rockstargames.com/gta-v"><div class="game">GTA V</div></a>
+        <a href="https://www.roblox.com/home"><div class="game">Roblox</div></a>
+        <a href="https://terraria.org/"><div class="game">Terraria</div></a>
+        <a href="https://gmod.facepunch.com/"><div class="game">Garry's Mod</div></a>
+        <a href="https://www.nomanssky.com/"><div class="game">No Man's Sky</div></a>
+        <a href="https://teardowngame.com/"><div class="game">Teardown</div></a>
+      </div>
+
+    </div>
+  </div>
+</li>
+
+        <li class="nav-item"><a class="nav-link" href="landingpage.html">Landing Page</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign up</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+
+<!------------------------------------------------------------------------->
+</nav>
+
+<div class="content">
+    <h1>Here are some games that our guests recommend</h1>
+    <br>
+    <div class="featured-games">
+
+        <div class="card">
+            <h3>Minecraft</h3>
+            <p>Sandbox & Survival game, build, explore, and survive in a blocky world.</p>
+        </div>
+
+        <div class="card">
+            <h3>Call of Duty</h3>
+            <p>Action-packed shooting game, multiplayer battles and epic campaigns.</p>
+        </div>
+
+        <div class="card">
+            <h3>GTA V</h3>
+            <p>Open-world sandbox game, drive, explore, and complete missions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Valorant</h3>
+            <p>Competitive tactical shooter with unique agents and abilities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Roblox</h3>
+            <p>Online platform for user-created games and social experiences.</p>
+        </div>
+
+        <div class="card">
+            <h3>CS2</h3>
+            <p>Competitive first-person shooter with tactical gameplay and team-based strategy.</p>
+        </div>
+
+        <div class="card">
+            <h3>Rust</h3>
+            <p>Online survival game with crafting, building, and PvP combat.</p>
+        </div>
+
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

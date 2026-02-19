@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameX Mega Menu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+/* Navbar Mega Menu */
+.navbar-nav {
+    align-items: center;
+}
+
+.custom-dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dropbtn:hover {
+    color: #ff0000;
+    text-shadow: 0 0 8px red;
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 900px;
+    background: #111;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.5);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+    z-index: 999;
+}
+
+.custom-dropdown:hover > .dropdown-content,
+.custom-dropdown.open > .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Genres layout */
+.genres {
+    display: flex;
+    gap: 25px;
+}
+
+.genre-box {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.genre-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px red;
+}
+
+.genre-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: red;
+    text-transform: uppercase;
+}
+
+.game {
+    font-size: 18px;
+    margin: 10px 0;
+    color: red;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.game:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 12px red;
+}
+
+/* Mobile support */
+@media(max-width: 991px){
+    .dropdown-content {
+        position: static;
+        transform: translateY(0);
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <img src="https://image2url.com/r2/default/images/1771263007591-328035b0-895a-4e0e-9355-4720e5d9ab95.png" alt="logo">
+    <a class="navbar-brand" href="landingpage.html">GameX</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+
+        <li class="nav-item custom-dropdown">
+  <a class="nav-link dropbtn">🎮 GAMES</a>
+
+  <div class="dropdown-content">
+    <div class="genres">
+
+      <div class="genre-box">
+        <div class="genre-title">Survival</div>
+        <a href="https://www.minecraft.net/en-us"><div class="game">Minecraft</div></a>
+        <a href="https://store.steampowered.com/app/252490/Rust/"><div class="game">Rust</div></a>
+        <a href="https://playark.com/"><div class="game">ARK</div></a>
+        <a href="https://store.steampowered.com/app/264710/Subnautica/"><div class="game">Subnautica</div></a>
+        <a href="https://endnightgames.com/games/the-forest"><div class="game">The Forest</div></a>
+        <a href="https://dayz.com/"><div class="game">DayZ</div></a>
+      </div>
+
+      <div class="genre-box">
+        <div class="genre-title">Shooting</div>
+        <a href="https://www.counter-strike.net/"><div class="game">CS2</div></a>
+        <a href="https://www.callofduty.com/"><div class="game">Call of Duty</div></a>
+        <a href="https://playvalorant.com/en-gb/"><div class="game">Valorant</div></a>
+        <a href="https://www.ea.com/en/games/apex-legends/apex-legends"><div class="game">Apex Legends</div></a>
+        <a href="https://overwatch.blizzard.com/en-us/"><div class="game">Overwatch 2</div></a>
+        <a href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege"><div class="game">Rainbow Six Siege</div></a>
+      </div>
+
+      <div class="genre-box">
+        <div class="genre-title">Sandbox</div>
+        <a href="https://www.rockstargames.com/gta-v"><div class="game">GTA V</div></a>
+        <a href="https://www.roblox.com/home"><div class="game">Roblox</div></a>
+        <a href="https://terraria.org/"><div class="game">Terraria</div></a>
+        <a href="https://gmod.facepunch.com/"><div class="game">Garry's Mod</div></a>
+        <a href="https://www.nomanssky.com/"><div class="game">No Man's Sky</div></a>
+        <a href="https://teardowngame.com/"><div class="game">Teardown</div></a>
+      </div>
+
+    </div>
+  </div>
+</li>
+
+        <li class="nav-item"><a class="nav-link" href="landingpage.html">Landing Page</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Log in</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+<!------------------------------sign up-------------------------------->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: white;
+      padding: 50px;
+      text-align: center;
+    }
+
+    .description {
+      font-size: 22px;
+      color: #ff4d4d;  /* red accent */
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .description span {
+      color: #00ffff; /* accent certain words */
+      font-weight: bold;
+    }
+  </style>
+    <div class="description">
+      ყველა ფუნქციის გასწვრივ წვდომისთვის და სიახლეების მიღებისთვის დარეგისტრირდი.
+  </div>
+<!-- Carousel wrapper -->
+<div id="carouselExampleFade" class="carousel slide carousel-fade position-relative" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-inner" style="height: 400px;">
+    <div class="carousel-item active">
+      <img src="https://assets-prd.ignimgs.com/2021/12/14/minecraft-1639513933156.jpg" class="d-block w-100 carousel-img">
+    </div>
+    <div class="carousel-item">
+      <img src="https://pbs.twimg.com/media/Gu9IA2MW8AAMzVb.png" class="d-block w-100 carousel-img">
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn.mobygames.com/covers/10039316-rust-console-edition-playstation-4-front-cover.jpg" class="d-block w-100 carousel-img">
+    </div>
+    <div class="carousel-item">
+      <img src="https://media.licdn.com/dms/image/v2/D4D10AQHyEsCD1j5VTg/image-shrink_800/image-shrink_800/0/1695881191823?e=2147483647&v=beta&t=yPzuRfCq8FN6P7LPSDAlZPp-DtqmNK7zxBpMhWiTouA" class="d-block w-100 carousel-img">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+
+  <!-- Overlay Form -->
+  <div class="carousel-form-overlay d-flex justify-content-center align-items-center">
+    <form class="p-4 bg-dark bg-opacity-75 rounded" style="min-width: 300px; max-width: 400px;">
+      <h4 class="text-center text-danger mb-3">დარეგისტრირდი</h4>
+      <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label text-white">ელ-ფოსტა</label>
+        <input type="email" class="form-control" id="exampleInputEmail1">
+      </div>
+      <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label text-white">პაროლი</label>
+        <input type="password" class="form-control" id="exampleInputPassword1">
+      </div>
+      <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+        <label class="form-check-label text-white" for="exampleCheck1">ამ პნოპკის დაჭერით, თქვენ ეთანხმებით კონფიდენციალურობის პოლიტიკას და პასუხობთ საიტის წესებს (<a href="privacypolicy.html">Guidelines</a>).</label>
+      </div>
+      <button type="submit" class="btn btn-danger w-100">Submit</button>
+    </form>
+  </div>
+</div>
+
+<style>
+.carousel-img {
+  height: 400px;
+  object-fit: cover;
+}
+
+/* Overlay Form */
+.carousel-form-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* slides can still be clicked */
+}
+
+.carousel-form-overlay form {
+  pointer-events: auto; /* form is clickable */
+}
+</style>
+
+    <footer>
+        &copy; 2026 GameHub | All Rights Reserved
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

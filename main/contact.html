@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - GameHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+          <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Body & General Colors */
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar-nav {
+    align-items: center;
+}
+
+.custom-dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dropbtn:hover {
+    color: #ff0000;
+    text-shadow: 0 0 8px red;
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 900px;
+    background: #111;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.5);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+    z-index: 999;
+}
+
+.custom-dropdown:hover > .dropdown-content,
+.custom-dropdown.open > .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Genres layout */
+.genres {
+    display: flex;
+    gap: 25px;
+}
+
+.genre-box {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.genre-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px red;
+}
+
+.genre-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: red;
+    text-transform: uppercase;
+}
+
+.game {
+    font-size: 18px;
+    margin: 10px 0;
+    color: red;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.game:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 12px red;
+}
+
+/* Mobile support */
+@media(max-width: 991px){
+    .dropdown-content {
+        position: static;
+        transform: translateY(0);
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+}
+
+        /* Header */
+        .contact-header {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            color: #ff1a1a;
+            text-shadow: 2px 2px #000;
+        }
+
+        .contact-header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .contact-header p {
+            font-size: 1.2rem;
+            color: #fff;
+        }
+
+        /* Form Card */
+        .contact-card {
+            background-color: #111;
+            border: 2px solid #ff1a1a;
+            border-radius: 15px;
+            padding: 40px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 0 20px #ff1a1a;
+        }
+
+        /* Form Labels & Inputs */
+        .contact-card label {
+            color: #ff1a1a;
+            font-weight: bold;
+        }
+
+        .contact-card input,
+        .contact-card textarea {
+            background-color: #222;
+            border: 1px solid #ff1a1a;
+            color: #fff;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .contact-card input:focus,
+        .contact-card textarea:focus {
+            outline: none;
+            border-color: #ff4d4d;
+            box-shadow: 0 0 10px #ff1a1a;
+        }
+
+        /* Submit Button */
+        .contact-card button {
+            background-color: #ff1a1a;
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .contact-card button:hover {
+            background-color: #e60000;
+            box-shadow: 0 0 15px #ff1a1a;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #fff;
+            border-top: 2px solid #ff1a1a;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <img src="https://image2url.com/r2/default/images/1771263007591-328035b0-895a-4e0e-9355-4720e5d9ab95.png" alt="logo">
+    <a class="navbar-brand" href="landingpage.html">GameX</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+
+        <li class="nav-item custom-dropdown">
+  <a class="nav-link dropbtn">🎮 GAMES</a>
+
+<div class="dropdown-content">
+    <div class="genres">
+
+      <div class="genre-box">
+        <div class="genre-title">Survival</div>
+        <a href="https://www.minecraft.net/en-us"><div class="game">Minecraft</div></a>
+        <a href="https://store.steampowered.com/app/252490/Rust/"><div class="game">Rust</div></a>
+        <a href="https://playark.com/"><div class="game">ARK</div></a>
+        <a href="https://store.steampowered.com/app/264710/Subnautica/"><div class="game">Subnautica</div></a>
+        <a href="https://endnightgames.com/games/the-forest"><div class="game">The Forest</div></a>
+        <a href="https://dayz.com/"><div class="game">DayZ</div></a>
+      </div>
+
+      <div class="genre-box">
+        <div class="genre-title">Shooting</div>
+        <a href="https://www.counter-strike.net/"><div class="game">CS2</div></a>
+        <a href="https://www.callofduty.com/"><div class="game">Call of Duty</div></a>
+        <a href="https://playvalorant.com/en-gb/"><div class="game">Valorant</div></a>
+        <a href="https://www.ea.com/en/games/apex-legends/apex-legends"><div class="game">Apex Legends</div></a>
+        <a href="https://overwatch.blizzard.com/en-us/"><div class="game">Overwatch 2</div></a>
+        <a href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege"><div class="game">Rainbow Six Siege</div></a>
+      </div>
+
+      <div class="genre-box">
+        <div class="genre-title">Sandbox</div>
+        <a href="https://www.rockstargames.com/gta-v"><div class="game">GTA V</div></a>
+        <a href="https://www.roblox.com/home"><div class="game">Roblox</div></a>
+        <a href="https://terraria.org/"><div class="game">Terraria</div></a>
+        <a href="https://gmod.facepunch.com/"><div class="game">Garry's Mod</div></a>
+        <a href="https://www.nomanssky.com/"><div class="game">No Man's Sky</div></a>
+        <a href="https://teardowngame.com/"><div class="game">Teardown</div></a>
+      </div>
+
+    </div>
+  </div>
+</li>
+
+        <li class="nav-item"><a class="nav-link" href="landingpage.html">Landing Page</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign up</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+    <!-- Header Section -->
+    <section class="contact-header">
+        <h1>დაგვეკონტაქტეთ</h1>
+        <p>კითხვა გაქვთ ჩვენ ვებსაიტზე? გამოგვიგზავნეთ მესიჯი!</p>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form mb-5">
+        <div class="contact-card">
+            <form>
+                <div class="mb-3">
+                    <label for="name" class="form-label">სახელი და გვარი</label>
+                    <input type="text" class="form-control" id="name" placeholder="ჩაწერეთ თქვენი სახელი" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">ელფოსტა</label>
+                    <input type="email" class="form-control" id="email" placeholder="ჩაწერეთ თქვენი ელფოსტა" required>
+                </div>
+                <div class="mb-3">
+                    <label for="subject" class="form-label">საგანი</label>
+                    <input type="text" class="form-control" id="subject" placeholder="საგანი" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">მესიჯი</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="ჩაწერეთ თქვენი მესიჯი..." required></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit">გააგზავნეთ შეტყობინება</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 GameHub | All Rights Reserved
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+            integrity="sha384-bmgI+pb9MfaANm7mYwhhNJkSOMqQu9zE+LtW/G8j7bXjPz1fiC7k93a1Fi8uU9s7" 
+            crossorigin="anonymous"></script>
+</body>
+</html>
